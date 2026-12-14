@@ -1,0 +1,6 @@
+高性價比人生指南 · life-decision-guide-hk skill（香港版）
+Fork 日期：2026-12-14
+上游原版：eternity4719/HowToLiveBetter，commit 2e42ee1（2026-12-09），簡體中文
+本版：OpenCC s2hk 轉正體中文（香港）＋香港在地化改寫（制度條目查香港官方來源核實，查閱日期 2026-12-14）
+35 節 785 條，長文 11 篇（含香港在地化待核）
+上游倉庫：https://github.com/eternity4719/HowToLiveBetter
